@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>forms</title>
+    </head>
+    <body>
+    <fieldset>
+        <legend><b> Registration Details</b></legend>
+    <h2>Registration Form</h2>
+    
+    <form>
+     
+    <table>
+        <tr>
+      <td><label for="name" >First Name</label></td>
+      <td><input type="text" id="name" placeholder="enter name"></td>
+      </tr>
+
+      <tr>
+        <td><label for="name" >Surname</label></td>
+        <td><input type="text" id="name" placeholder="enter surname"></td>
+      </tr>
+
+      <tr>
+      <td><label for="mobile" >Mobile Number</label></td>
+      <td><input type="tel" id="mobile" placeholder="123456789"></td>
+      </tr>
+
+      <tr>
+      <td><label for="email" >Email</label></td>
+      <td><input type="email" id="email" placeholder="enter email"></td>
+      </tr>
+
+      <tr>
+      <td><label for="password">Password</label></td>
+      <td><input type="password" id="password"></td>
+      </tr>
+
+      <tr>
+      <td><label for=" confirm password"> Confirm Password</label></td>
+      <td><input type="password" id="confirm password"></td>
+      </tr>
+
+      <tr>
+        <td><label for="dateofbirth">Date of birth</label></td>
+       <td><input type="date" id="dateofbirth"></td>
+      </tr>
+
+      <tr>
+        <td><label for="age">Age</label></td>
+      <td><input type="number" id="age" max="30"></td>
+    </tr>
+      
+   <tr>
+    <td><label>Gender</label></td>
+
+    <td>
+        <input type="radio" name="gender" id="male">
+        <label for="male">Male</label>
+    </td>
+
+    <td>
+        <input type="radio" name="gender" id="female">
+        <label for="female">Female</label>
+    </td>
+
+    <td>
+        <input type="radio" name="gender" id="others">
+        <label for="others">Others</label>
+    </td>
+</tr>
+
+      <tr>
+        <td><label for="select country">Select Country</label></td>
+       <td><select>
+        <option value="india">INDIA</option>
+        <option value="usa">USA</option>
+        <option value="russia">RUSSIA</option>
+        <option value="uae">UAE</option>
+        <option value="egypt">EGYPT</option>
+        <option value="germany">GERMANY</option>
+      </select>
+      </td>
+    </tr>
+    
+      <tr>
+        <td><label for="upload picture">Upload Picture</label></td>
+      <td><input type="file" id="picture" name="upload picture" value="upload picture"></td>
+    </tr>
+      
+    <tr>
+        <td><input type="reset" id="reset" name="reset"></td>
+    </tr>
+    </table>
+    </fieldset>
+<fieldset>
+    <legend><b>Course Details</b></legend>
+<table>
+
+    
+    <h3>Course Details</h3>
+    <table>
+
+        <tr>
+            <td><label for="course">Select Course</label></td>
+            <td>
+                <select id="course">
+                    <option>Java Full Stack</option>
+                    <option>Python Full Stack</option>
+                    <option>MERN Stack</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label>Delivery Mode</label></td>
+            <td>
+                <input type="radio" name="mode" id="online">
+                <label for="online">Online</label>
+
+                <input type="radio" name="mode" id="offline">
+                <label for="offline">Offline</label>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="institute">Institute Name</label></td>
+            <td>
+                <input type="text" id="institute" placeholder="THOPSTECH">
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="comments">Comments</label></td>
+            <td>
+                <textarea id="comments" rows="5" cols="30"></textarea>
+            </td>
+        </tr>
+
+    
+
+</table>
+
+
+   </fieldset>   
+    </form>
+    </body>
+    </html>
